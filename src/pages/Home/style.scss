@@ -1,0 +1,95 @@
+body {
+    background-color: #12141B;
+    height: calc(100vh - 110px);
+    overflow: hidden;
+}
+
+.home {
+    padding: 110px 32px 0px 32px;
+    overflow: auto;
+}
+
+.loading {
+    width: 100vh;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Jura", sans-serif;
+    font-size: 50px;
+    color: #DCD8D3;
+}
+
+.refresh {
+    width: 132px;
+    height: 40px;
+    border: none;
+    background-color: transparent;
+    font-family: "Jura", sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    color: #CF7B5A;
+    cursor: pointer;
+}
+
+.header {
+    padding: 0px 32px 0px 32px;
+    width: 100%;
+    height: 110px;
+    background-color: #12141B;
+    position: fixed;
+    z-index: 1000;
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main {
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+.userList {
+    height: 75vh;
+    display: flex;
+    flex-wrap: wrap;
+    width: calc(100% - 340px);
+    overflow-y: auto;
+}
+
+.userList.scrolling {
+  box-shadow: inset 0px 8px 16px rgba(0, 0, 0, 0.733), 0px -8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.userList::-webkit-scrollbar {
+    width: 4px;
+    height: 10px;
+  }
+  
+.userList::-webkit-scrollbar-track {
+    background: #27292f;
+    border-radius: 100px;
+  }
+  
+.userList::-webkit-scrollbar-thumb {
+    background: #E8E8E8;
+    border-radius: 100px;
+    height: 30px;
+  }
+
+.userList::-webkit-scrollbar-thumb:hover {
+    cursor: pointer;
+  }
+
+.statistics {
+    position: fixed;
+    top: 110px;
+    right: 32px;
+    width: 332px;
+    height: 75%;
+    background-color: #1E2027;
+    border-radius: 16px;
+}
